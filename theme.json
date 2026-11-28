@@ -1,0 +1,13 @@
+{
+  "id": "zen-context-menu-motion",
+  "name": "Context Menu Motion",
+  "description": "Animates the native page context-menu window from the pointer with blur, fade and reverse close motion.",
+  "author": "Custom",
+  "version": "1.3.0",
+  "scripts": {
+    "context-menu-motion.uc.js": {
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  },
+  "fork": ["zen"]
+}
